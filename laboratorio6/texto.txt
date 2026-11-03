@@ -1,0 +1,77 @@
+PORTAL DAM | TECNOLOGÍA Y DESARROLLO
+
+Portal de Tecnología y Desarrollo
+
+Noticias, módulos y recursos para estudiantes de 1.º de DAM.
+
+Inicio | Módulos | Noticias | Recursos | Contacto
+
+--------------------------------------------------
+
+Bienvenidos al portal
+
+Este espacio reúne recursos prácticos y propuestas para aprender a desarrollar aplicaciones.
+
+Nuestro objetivo es aprender construyendo proyectos y compartir lo que descubrimos.
+
+--------------------------------------------------
+
+Módulos que exploramos
+
+Lenguajes de Marcas
+
+Aprenderemos a estructurar documentos HTML y a comprender cómo funciona la web.
+
+Ver conceptos de HTML
+
+• Elementos, atributos y anidamiento
+• Documentos y enlaces
+• HTML semántico y accesibilidad básica
+
+Programación
+
+Practicaremos lógica, algoritmos y organización del código a través de pequeños retos.
+
+Bases de Datos
+
+Investigaremos cómo almacenar y consultar información organizada.
+
+--------------------------------------------------
+
+Noticias de nuestro laboratorio ficticio
+
+Un prototipo convierte ideas en páginas web
+
+Publicado el 20 de octubre de 2026 · Equipo de redacción
+
+Un equipo imaginario presenta un prototipo para organizar apuntes y proyectos utilizando HTML.
+
+Categoría: proyectos de aula · Noticia ficticia
+
+Nuevo desafío: documentar antes de programar
+
+Publicado el 27 de octubre de 2026
+
+Los participantes tendrán que explicar qué etiquetas han escogido y por qué.
+
+--------------------------------------------------
+
+Recursos para investigar
+
+Figura 1. Relación entre navegador, comunicación HTTP y servidor.
+
+Documentación de referencia:
+HTML en MDN
+
+Comprueba tu trabajo en el validador HTML.
+
+--------------------------------------------------
+
+Contacto editorial
+
+Portal DAM (proyecto ficticio)
+
+Correo de ejemplo:
+portal@example.org
+
+© 2026 Portal DAM · Información ficticia creada para una práctica de HTML.

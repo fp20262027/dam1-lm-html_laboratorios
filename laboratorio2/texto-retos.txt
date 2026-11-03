@@ -1,0 +1,25 @@
+RETOS | CLUB DE EXPLORADORES DIGITALES
+
+Retos del club
+
+Inicio | Retos | Recursos
+
+--------------------------------------------------
+
+Misión 01: reconstruir una página
+
+Representa una noticia usando HTML semántico.
+
+Misión 02: navegar sin perderse
+
+Crea enlaces entre páginas con rutas relativas.
+
+Misión 03: encontrar el fallo
+
+Corrige un enlace que apunta a una carpeta equivocada.
+
+Consultar las normas del club
+
+--------------------------------------------------
+
+Club de Exploradores Digitales · Proyecto de aula ficticio

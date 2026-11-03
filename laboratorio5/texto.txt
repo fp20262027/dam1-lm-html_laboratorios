@@ -1,0 +1,89 @@
+PRÁCTICA - FORMULARIOS Y COMPONENTES INTERACTIVOS
+
+Práctica de Maquetación: Formularios Avanzados
+
+Plantilla diseñada para practicar controles de entrada de datos, validaciones nativas, agrupaciones y elementos interactivos.
+
+--------------------------------------------------
+
+Instrucciones y Requisitos de la Práctica (Haz clic para desplegar)
+
+Para completar este ejercicio correctamente utilizando vuestra guía, debéis aseguraros de que:
+
+• Cada campo input esté correctamente enlazado a su etiqueta mediante el atributo for y el id.
+
+• Se utilicen los atributos booleanos correspondientes (como required o checked).
+
+• Los campos de selección única utilicen el mismo atributo name.
+
+--------------------------------------------------
+
+1. Datos Personales del Alumno
+
+Nombre completo:
+[Ej. Ana García López]
+
+Correo electrónico corporativo:
+[usuario@alumnos.fplumara.com]
+
+Contraseña de acceso:
+[Mínimo 8 caracteres]
+
+Teléfono de contacto:
+[600123456]
+
+Fecha de nacimiento:
+[Seleccionar fecha]
+
+--------------------------------------------------
+
+2. Preferencias del Curso
+
+Módulo formativo principal:
+
+-- Selecciona un módulo --
+• Lenguajes de Marcas y Sistemas de Gestión de Información
+• Fundamentos de Programación
+• Fundamentos de Computación en la Nube
+
+Nivel previo de experiencia (1 al 10):
+[5]
+
+Grado de motivación actual:
+[75]
+
+Color identificativo para tu entorno:
+[#2563eb]
+
+--------------------------------------------------
+
+3. Modalidad y Herramientas
+
+Modalidad de asistencia:
+
+(●) Presencial en el aula
+( ) Teleformación / Aula Virtual
+
+Sistemas operativos que utilizas habitualmente:
+
+☑ Linux (Ubuntu / Debian)
+☐ Windows 11
+☐ macOS
+
+--------------------------------------------------
+
+4. Observaciones Finales
+
+Comentarios o dudas adicionales:
+
+[Escribe aquí cualquier aclaración para el profesor...]
+
+☐ Confirmo que los datos introducidos son correctos y autorizo su tratamiento académico.
+
+[Enviar Formulario]
+
+[Restablecer Campos]
+
+--------------------------------------------------
+
+© 2026 Departamento de Informática — Práctica de Formularios HTML5

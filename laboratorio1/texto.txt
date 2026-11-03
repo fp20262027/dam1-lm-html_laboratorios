@@ -1,0 +1,66 @@
+PRÁCTICA - ELEMENTOS ESPECIALIZADOS Y TIPOGRAFÍA HTML
+
+Encabezado Principal (H1)
+
+Subtítulo de Sección (H2)
+
+Encabezado de Nivel 3 (H3)
+
+--------------------------------------------------
+
+Formatos Tipográficos y Semántica en Línea
+
+En HTML podemos marcar fragmentos específicos con significado semántico:
+
+• Texto resaltado con la etiqueta mark: Este término es prioritario en la búsqueda.
+
+• Información secundaria o avisos legales con small:
+(Campo obligatorio sujeto a normativa).
+
+• Fórmulas científicas y matemáticas usando superíndices y subíndices:
+H₂O se escribe con sub y x² con sup (ej: H₂O y x²).
+
+• Abreviaturas técnicas explicadas con la etiqueta abbr:
+HTML y CSS.
+
+• Citas textuales breves dentro de un párrafo usando q:
+El profesor indicó que "la semántica es el corazón de la web".
+
+--------------------------------------------------
+
+Bloques de Código y Texto Preformateado
+
+Para mostrar fragmentos de código fuente en línea usamos code, pero si queremos conservar espacios y saltos de línea exactos, empleamos la etiqueta pre:
+
+# Ejemplo de script de automatización en Python
+def validar_etiqueta(tag):
+    etiquetas_validas = ["header", "main", "footer", "section"]
+    return tag in etiquetas_validas
+
+--------------------------------------------------
+
+Listas de Definición
+
+Ideales para glosarios, diccionarios de términos o pares clave-valor:
+
+DOM (Document Object Model)
+
+Interfaz de programación para documentos HTML y XML que presenta la estructura del documento como un árbol de nodos.
+
+CDN (Content Delivery Network)
+
+Red de servidores distribuidos geográficamente que optimizan la entrega de recursos estáticos y librerías externas.
+
+Semántica Web
+
+Filosofía de diseño web donde las etiquetas reflejan fielmente el significado del contenido y no su apariencia visual.
+
+--------------------------------------------------
+
+Multimedia y Figuras Ilustrativas
+
+Figura 1: Relación jerárquica de nodos en la estructura del documento HTML.
+
+--------------------------------------------------
+
+© 2026 Departamento de Informática — Práctica de Tipografía y Estructuras Menores

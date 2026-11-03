@@ -1,0 +1,27 @@
+RECURSOS | CLUB DE EXPLORADORES DIGITALES
+
+Biblioteca de recursos
+
+Inicio | Retos | Recursos
+
+--------------------------------------------------
+
+Documentación
+
+• Referencia HTML (MDN)
+
+• Validador HTML
+
+Herramientas
+
+• Visual Studio Code
+
+• Herramientas de desarrollo del navegador
+
+• Git
+
+Volver a la portada
+
+--------------------------------------------------
+
+Club de Exploradores Digitales · Proyecto de aula ficticio

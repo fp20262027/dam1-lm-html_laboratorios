@@ -1,0 +1,39 @@
+EXPEDICIÓN PIXEL | GALERÍA MULTIMEDIA
+
+Expedición Pixel: diario visual
+
+Tres destinos imaginarios, imágenes adaptables y contenido multimedia.
+
+--------------------------------------------------
+
+1. La galería
+
+Figura 1. Aurora sobre las montañas.
+
+Figura 2. Travesía por el desierto.
+
+2. Imagen adaptable
+
+El navegador selecciona el recurso disponible dentro de picture.
+
+Prueba a reducir la ventana y a inspeccionar qué imagen carga el navegador.
+
+--------------------------------------------------
+
+3. Sonido de la expedición
+
+Reproduce una señal de prueba con los controles nativos del navegador:
+
+Tu navegador no admite el elemento audio.
+
+4. Vídeo de prueba
+
+Vídeo local de demostración:
+
+Tu navegador no admite el elemento video.
+
+Las imágenes y los archivos multimedia se incluyen en el material de la actividad.
+
+--------------------------------------------------
+
+Expedición Pixel · Galería de demostración para clase

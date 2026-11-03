@@ -1,0 +1,35 @@
+CLUB DE EXPLORADORES DIGITALES | INICIO
+
+Club de Exploradores Digitales
+
+Un lugar para aprender, experimentar y compartir recursos de informática.
+
+Inicio | Retos | Recursos | Normas del club
+
+--------------------------------------------------
+
+Bienvenido al club
+
+Este portal reúne desafíos de programación y enlaces útiles para estudiantes de DAM.
+
+Explora el contenido
+
+• Misión 01: retos semanales
+• Biblioteca de documentación
+• Herramientas recomendadas
+
+Normas del club
+
+1. Investiga antes de pedir ayuda.
+2. Comparte soluciones y explica cómo funcionan.
+3. No compartas contraseñas ni datos personales.
+
+Volver al inicio (salta al comienzo de esta página).
+
+Consultar HTML en MDN (abre otra pestaña)
+
+--------------------------------------------------
+
+Club de Exploradores Digitales · Proyecto de aula ficticio
+
+Escríbenos

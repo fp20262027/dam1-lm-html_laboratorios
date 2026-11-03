@@ -1,0 +1,47 @@
+PRÁCTICA - TABLAS AVANZADAS Y LISTAS CON LETRAS
+
+Práctica de Maquetación: Listas y Tablas
+
+Ejercicio para practicar atributos en listas (type) y combinación de celdas (colspan y rowspan).
+
+--------------------------------------------------
+
+1. Listas Ordenadas con Letras
+
+Fases del proyecto (utilizando letras minúsculas con type="a"):
+
+a. Diseño del boceto inicial en papel.
+b. Creación de la estructura HTML sin estilos.
+c. Validación sintáctica del código.
+d. Publicación en el servidor web.
+
+Clasificación de tareas (utilizando letras mayúsculas con type="A"):
+
+A. Fase de Análisis de Requisitos
+B. Fase de Maquetación Básica
+C. Fase de Pruebas y Revisión
+
+--------------------------------------------------
+
+2. Tabla con Celdas Combinadas (colspan y rowspan)
+
+En esta tabla combinamos celdas horizontales (columnas) y verticales (filas):
+
+Módulo | Día | Horario | Aula
+
+Lenguaje de Marcas | Lunes | 08:30 - 10:20 | Aula 102
+Lenguaje de Marcas | Miércoles | 10:40 - 12:30 | Lab. Informática
+
+— DESCANSO / RECREO (12:30 - 13:00) —
+
+Programación | Jueves | 13:00 - 14:50 | Aula 102
+
+--------------------------------------------------
+
+3. Ejemplo Visual y Recursos
+
+Ilustración 1: Representación de uniones de celda horizontal (colspan) y vertical (rowspan).
+
+--------------------------------------------------
+
+© 2026 Departamento de Informática — Lenguajes de Marcas
