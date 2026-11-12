@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Práctica - Tablas avanzadas y listas con letras</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/water.css">
+</head>
+<body>
+  <h1>Práctica de Maquetación: Listas y Tablas</h1>
+  <p>Ejercicio para practicar atributos en listas (<code>type</code>) y combinación de celdas (<code>colspan</code> y <code>rowspan</code>).</p>
+
+  <hr>
+
+  <h2>1. Listas Ordenadas con Letras</h2>
+  <p><strong>Fases del proyecto (utilizando letras minúsculas con <code>type="a"</code>):</strong></p>
+  <ol type="a">
+    <li>Diseño del boceto inicial en papel.</li>
+    <li>Creación de la estructura HTML sin estilos.</li>
+    <li>Validación sintáctica del código.</li>
+    <li>Publicación en el servidor web.</li>
+  </ol>
+
+  <p><strong>Clasificación de tareas (utilizando letras mayúsculas con <code>type="A"</code>):</strong></p>
+  <ol type="A">
+    <li>Fase de Análisis de Requisitos</li>
+    <li>Fase de Maquetación Básica</li>
+    <li>Fase de Pruebas y Revisión</li>
+  </ol>
+
+  <hr>
+
+  <h2>2. Tabla con Celdas Combinadas (<code>colspan</code> y <code>rowspan</code>)</h2>
+  <p>En esta tabla combinamos celdas horizontales (columnas) y verticales (filas):</p>
+  <table border="1">
+    <thead>
+      <tr>
+        <th>Módulo</th>
+        <th>Día</th>
+        <th>Horario</th>
+        <th>Aula</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td rowspan="2"><strong>Lenguaje de Marcas</strong></td>
+        <td>Lunes</td>
+        <td>08:30 - 10:20</td>
+        <td>Aula 102</td>
+      </tr>
+      <tr>
+        <td>Miércoles</td>
+        <td>10:40 - 12:30</td>
+        <td>Lab. Informática</td>
+      </tr>
+      <tr>
+        <td colspan="4"><em>— DESCANSO / RECREO (12:30 - 13:00) —</em></td>
+      </tr>
+      <tr>
+        <td><strong>Programación</strong></td>
+        <td>Jueves</td>
+        <td>13:00 - 14:50</td>
+        <td>Aula 102</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <hr>
+
+  <h2>3. Ejemplo Visual y Recursos</h2>
+  <img src="https://placehold.co/700x200/10b981/ffffff?text=Ejemplo+Visual:+colspan+y+rowspan" alt="Ejemplo visual: colspan y rowspan">
+  <p><small>Ilustración 1: Representación de uniones de celda horizontal (colspan) y vertical (rowspan).</small></p>
+
+  <hr>
+
+  <p><small>© 2026 Departamento de Informática — Lenguajes de Marcas</small></p>
+</body>
+</html>
