@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Práctica - Formularios y componentes interactivos</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/water.css">
+</head>
+<body>
+  <h1>Práctica de Maquetación: Formularios Avanzados</h1>
+  <p>Plantilla diseñada para practicar controles de entrada de datos, validaciones nativas, agrupaciones y elementos interactivos.</p>
+
+  <hr>
+
+  <details>
+    <summary><strong>Instrucciones y Requisitos de la Práctica</strong> (Haz clic para desplegar)</summary>
+    <p>Para completar este ejercicio correctamente utilizando vuestra guía, debéis aseguraros de que:</p>
+    <ul>
+      <li>Cada campo <code>input</code> esté correctamente enlazado a su etiqueta mediante el atributo <code>for</code> y el <code>id</code>.</li>
+      <li>Se utilicen los atributos booleanos correspondientes (como <code>required</code> o <code>checked</code>).</li>
+      <li>Los campos de selección única utilicen el mismo atributo <code>name</code>.</li>
+    </ul>
+  </details>
+
+  <hr>
+
+  <form action="#" method="post">
+    <fieldset>
+      <legend>1. Datos Personales del Alumno</legend>
+
+      <label for="nombre">Nombre completo:</label><br>
+      <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana García López" required><br>
+
+      <label for="correo">Correo electrónico corporativo:</label><br>
+      <input type="email" id="correo" name="correo" placeholder="usuario@alumnos.fplumara.com" required><br>
+
+      <label for="password">Contraseña de acceso:</label><br>
+      <input type="password" id="password" name="password" placeholder="Mínimo 8 caracteres" minlength="8" required><br>
+
+      <label for="telefono">Teléfono de contacto:</label><br>
+      <input type="tel" id="telefono" name="telefono" placeholder="600123456"><br>
+
+      <label for="nacimiento">Fecha de nacimiento:</label><br>
+      <input type="date" id="nacimiento" name="nacimiento">
+    </fieldset>
+
+    <hr>
+
+    <fieldset>
+      <legend>2. Preferencias del Curso</legend>
+
+      <label for="modulo">Módulo formativo principal:</label><br>
+      <select id="modulo" name="modulo" required>
+        <option value="">-- Selecciona un módulo --</option>
+        <option value="lm">Lenguajes de Marcas y Sistemas de Gestión de Información</option>
+        <option value="prog">Fundamentos de Programación</option>
+        <option value="cloud">Fundamentos de Computación en la Nube</option>
+      </select><br>
+
+      <label for="nivel">Nivel previo de experiencia (1 al 10):</label><br>
+      <input type="number" id="nivel" name="nivel" min="1" max="10" value="5"><br>
+
+      <label for="motivacion">Grado de motivación actual:</label><br>
+      <input type="range" id="motivacion" name="motivacion" min="0" max="100" value="75"><br>
+
+      <label for="color">Color identificativo para tu entorno:</label><br>
+      <input type="color" id="color" name="color" value="#2563eb">
+    </fieldset>
+
+    <hr>
+
+    <fieldset>
+      <legend>3. Modalidad y Herramientas</legend>
+
+      <p><strong>Modalidad de asistencia:</strong></p>
+      <input type="radio" id="presencial" name="modalidad" value="presencial" checked>
+      <label for="presencial">Presencial en el aula</label><br>
+      <input type="radio" id="teleformacion" name="modalidad" value="teleformacion">
+      <label for="teleformacion">Teleformación / Aula Virtual</label>
+
+      <p><strong>Sistemas operativos que utilizas habitualmente:</strong></p>
+      <input type="checkbox" id="linux" name="so" value="linux" checked>
+      <label for="linux">Linux (Ubuntu / Debian)</label><br>
+      <input type="checkbox" id="windows" name="so" value="windows">
+      <label for="windows">Windows 11</label><br>
+      <input type="checkbox" id="macos" name="so" value="macos">
+      <label for="macos">macOS</label>
+    </fieldset>
+
+    <hr>
+
+    <fieldset>
+      <legend>4. Observaciones Finales</legend>
+
+      <label for="comentarios">Comentarios o dudas adicionales:</label><br>
+      <textarea id="comentarios" name="comentarios" rows="4" placeholder="Escribe aquí cualquier aclaración para el profesor..."></textarea><br>
+
+      <input type="checkbox" id="confirmo" name="confirmo" required>
+      <label for="confirmo">Confirmo que los datos introducidos son correctos y autorizo su tratamiento académico.</label>
+    </fieldset>
+
+    <p>
+      <button type="submit">Enviar Formulario</button>
+      <button type="reset">Restablecer Campos</button>
+    </p>
+  </form>
+
+  <hr>
+
+  <footer>
+    <small>© 2026 Departamento de Informática — Práctica de Formularios HTML5</small>
+  </footer>
+</body>
+</html>

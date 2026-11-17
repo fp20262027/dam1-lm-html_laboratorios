@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expedición Pixel | Galería multimedia</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/water.css">
+</head>
+<body>
+  <header>
+    <h1>Expedición Pixel: diario visual</h1>
+    <p>Tres destinos imaginarios, imágenes adaptables y contenido multimedia.</p>
+    <hr>
+  </header>
+
+  <main>
+    <h2>1. La galería</h2>
+    <figure>
+      <img src="img/aurora.png" alt="Aurora boreal sobre unas montañas oscuras" width="480" loading="lazy">
+      <figcaption>Figura 1. Aurora sobre las montañas.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/desierto.png" alt="Dunas del desierto con un sol al fondo" width="480" loading="lazy">
+      <figcaption>Figura 2. Travesía por el desierto.</figcaption>
+    </figure>
+
+    <h2>2. Imagen adaptable</h2>
+    <p>El navegador selecciona el recurso disponible dentro de <code>picture</code>.</p>
+    <picture>
+      <source media="(max-width: 600px)" srcset="img/oceano-movil.png">
+      <img src="img/oceano.png" alt="Océano profundo con un pez" width="480" loading="lazy">
+    </picture>
+    <p><small>Prueba a reducir la ventana y a inspeccionar qué imagen carga el navegador.</small></p>
+
+    <hr>
+
+    <h2>3. Sonido de la expedición</h2>
+    <p>Reproduce una señal de prueba con los controles nativos del navegador:</p>
+    <audio controls>
+      <source src="audio-demo.wav" type="audio/wav">
+      Tu navegador no admite el elemento audio.
+    </audio>
+
+    <h2>4. Vídeo de prueba</h2>
+    <p>Vídeo local de demostración:</p>
+    <video controls poster="img/aurora.png" width="480" height="270">
+      <source src="video-demo.mp4" type="video/mp4">
+      Tu navegador no admite el elemento video.
+    </video>
+    <p><small>Las imágenes y los archivos multimedia se incluyen en el material de la actividad.</small></p>
+
+    <hr>
+  </main>
+
+  <footer>
+    <small>Expedición Pixel · Galería de demostración para clase</small>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Práctica - Elementos especializados y tipografía HTML</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/water.css">
+</head>
+<body>
+  <header>
+    <h1>Encabezado Principal (H1)</h1>
+    <h2>Subtítulo de Sección (H2)</h2>
+    <h3>Encabezado de Nivel 3 (H3)</h3>
+  </header>
+
+  <hr>
+
+  <section>
+    <h2>Formatos Tipográficos y Semántica en Línea</h2>
+    <p>En HTML podemos marcar fragmentos específicos con significado semántico:</p>
+    <ul>
+      <li>Texto resaltado con la etiqueta mark: <mark>Este término es prioritario en la búsqueda</mark>.</li>
+      <li>Información secundaria o avisos legales con small: <small>(Campo obligatorio sujeto a normativa)</small>.</li>
+      <li>Fórmulas científicas y matemáticas usando superíndices y subíndices: $H_2O$ se escribe con <code>sub</code> y $x^2$ con <code>sup</code> (ej: H<sub>2</sub>O y x<sup>2</sup>).</li>
+      <li>Abreviaturas técnicas explicadas con la etiqueta abbr: <abbr title="HyperText Markup Language">HTML</abbr> y <abbr title="Cascading Style Sheets">CSS</abbr>.</li>
+      <li>Citas textuales breves dentro de un párrafo usando q: El profesor indicó que <q>la semántica es el corazón de la web</q>.</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Bloques de Código y Texto Preformateado</h2>
+    <p>Para mostrar fragmentos de código fuente en línea usamos <code>&lt;code&gt;</code>, pero si queremos conservar espacios y saltos de línea exactos, empleamos la etiqueta <code>&lt;pre&gt;</code>:</p>
+<pre><code># Ejemplo de script de automatización en Python
+def validar_etiqueta(tag):
+    etiquetas_validas = ["header", "main", "footer", "section"]
+    return tag in etiquetas_validas</code></pre>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Listas de Definición (Bloque 4: <code>&lt;dl&gt;</code>, <code>&lt;dt&gt;</code>, <code>&lt;dd&gt;</code>)</h2>
+    <p>Ideales para glosarios, diccionarios de términos o pares clave-valor:</p>
+    <dl>
+      <dt>DOM (Document Object Model)</dt>
+      <dd>Interfaz de programación para documentos HTML y XML que presenta la estructura del documento como un árbol de nodos.</dd>
+
+      <dt>CDN (Content Delivery Network)</dt>
+      <dd>Red de servidores distribuidos geográficamente que optimizan la entrega de recursos estáticos y librerías externas.</dd>
+
+      <dt>Semántica Web</dt>
+      <dd>Filosofía de diseño web donde las etiquetas reflejan fielmente el significado del contenido y no su apariencia visual.</dd>
+    </dl>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Multimedia y Figuras Ilustrativas</h2>
+    <figure>
+      <img src="https://placehold.co/700x200/4f46e5/ffffff?text=Esquema+del+DOM+y+Etiquetas" alt="Esquema del DOM y Etiquetas">
+      <figcaption>Figura 1: Relación jerárquica de nodos en la estructura del documento HTML.</figcaption>
+    </figure>
+  </section>
+
+  <hr>
+
+  <footer>
+    <small>© 2026 Departamento de Informática — Práctica de Tipografía y Estructuras Menores</small>
+  </footer>
+</body>
+</html>
